@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lateefatbankole.github.io/FUTURE_FS_03/sitemap.xml
