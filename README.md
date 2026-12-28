@@ -22,7 +22,7 @@ Phoenix Couture makes male fashion that blends cultural elegance with a streetwe
 - Shows the full price list for adult and children's wear, exactly as the business publishes it.
 - Explains that school uniform prices depend on the style and the quantity.
 - Displays a gallery of the business's work.
-- Lets a customer pick a style and send an order request. The form opens WhatsApp with the message already written, so no backend is needed.
+- Allows customers to select a style and enter their order details. Submitting the form generates a pre-filled WhatsApp message addressed to the business, allowing customers to complete their enquiry directly.
 - Shows the address, opening hours, phone number, social links and a Google Maps link.
 - Works on phones, tablets and desktops.
 
